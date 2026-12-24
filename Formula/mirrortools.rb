@@ -1,8 +1,8 @@
 class Mirrortools < Formula
   desc "Mirror HTTP, FTP, archive.org, IMAP and other services to local disk"
   homepage "https://github.com/rpajarola/mirrortools"
-  url "https://github.com/rpajarola/mirrortools/archive/refs/tags/v0.2.7.tar.gz"
-  sha256 "a79427b736f1a890dc5ca9715212525b628b0f8abcac05b8b930d2b05ed0efd1"
+  url "https://github.com/rpajarola/mirrortools/archive/refs/tags/v0.2.8.tar.gz"
+  sha256 "1b5592cd1f773c19a27d6dedd39077093d65157173c325263c8f8a550278e075"
   license "GPL-3.0-only"
   head "https://github.com/rpajarola/mirrortools.git", branch: "main"
 
