@@ -3,7 +3,7 @@ class GxemulRp < Formula
   homepage "https://github.com/rpajarola/gxemul"
   url "https://github.com/rpajarola/gxemul/archive/refs/tags/v1.1.tar.gz"
   version "1.1"
-  sha256 "f63969dd7bad92d8fa9d688c31254c76ec817736582ad45a96773dd7bf699c98"
+  sha256 "f381b55d52300684fc58f00ca0988bf14ecbf0f336647f95cd2c12fb92c8fc3a"
   license "BSD-3-Clause"
   head "https://github.com/rpajarola/gxemul.git", branch: "master"
 
