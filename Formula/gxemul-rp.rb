@@ -1,9 +1,9 @@
 class GxemulRp < Formula
   desc "Full-system emulator for MIPS, ARM, PowerPC, M88K, SuperH and other machines"
   homepage "https://github.com/rpajarola/gxemul"
-  url "https://github.com/rpajarola/gxemul/archive/refs/tags/v1.1.tar.gz"
-  version "1.1"
-  sha256 "f381b55d52300684fc58f00ca0988bf14ecbf0f336647f95cd2c12fb92c8fc3a"
+  url "https://github.com/rpajarola/gxemul/archive/refs/tags/v1.1.1.tar.gz"
+  version "1.1.1"
+  sha256 "ad06cab1b4a02d9c1d4cbd66c3637808bcbb280dbd9e1b75d1154c534223ad1d"
   license "BSD-3-Clause"
   head "https://github.com/rpajarola/gxemul.git", branch: "master"
 
